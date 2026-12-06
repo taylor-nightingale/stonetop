@@ -28,18 +28,7 @@
           "slug": "reservoir",
           "content": {
             "title": null,
-            "text": "A reservoir for the Stream to pool in"
-          },
-          "track": {
-            "max": 1
-          }
-        },
-        {
-          "type": "entry",
-          "slug": "water-uphill",
-          "content": {
-            "title": null,
-            "text": "Some way for water to flow uphill"
+            "text": "A reservoir for the Stream to pool in, and some way for water to flow uphill"
           },
           "track": {
             "max": 1
@@ -62,7 +51,6 @@
       "any": 2,
       "of": [
         "reservoir",
-        "water-uphill",
         "aqueducts"
       ]
     },
