@@ -9759,7 +9759,7 @@ button.stonetop-xp-toggle {
 
 /* The caret turns when the card is open — the same disclosure affordance the move rows use.
    Target only the card's own disclosure button, not nested move rows inside the card body. */
-.stonetop.sheet:is(.steading, .improvement) .steading-improvement-card.is-open > .steading-improvement-header .stonetop-move-caret {
+.stonetop.sheet:is(.steading, .improvement) .steading-improvement-card.is-open > .steading-improvement-card-top > .steading-improvement-disclosure > .stonetop-move-caret {
 	transform: rotate(90deg);
 }
 
